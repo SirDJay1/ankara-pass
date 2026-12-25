@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "AnkaraPass4ed1",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "owner_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
